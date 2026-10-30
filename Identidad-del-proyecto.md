@@ -3,6 +3,7 @@ EL nombre de nuestra aplicacion sera "_**Entradium**_", hicimos primero una lluv
 
 # Logotipo
 En el logotipo ya teniamos una idea de como la queriamos pero le dijimos a la ia que nos hiciera unos logos de prueba y de ahi elijimos el que mas nos gusto.
+
 <img src="https://github.com/Marcls2004/Projecte1_Repo_Server/blob/main/img_wiki/logo.png" width="300" alt="Logo del Proyecto">
 
 # Paleta de colores
