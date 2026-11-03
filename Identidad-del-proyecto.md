@@ -12,6 +12,6 @@ En el logotipo ya teniamos una idea de como la queriamos pero le dijimos a la ia
 - **Color de Fondo (Claro):** `#F8F9FA` (Interfaces limpias tanto en la Web/Wiki como en la APP y Desktop).
 - **Texto y Bajo Contraste:** `#1E1E2F` (Texto principal) y `#6C757D` (Texto secundario).
 
-# Tipografías Oficiales
+# Tipografías
 - **Cabeceras y Títulos:** Roboto Bold / Inter SemiBold.
 - **Cuerpo de texto y datos:** Roboto Regular / Inter Regular.
