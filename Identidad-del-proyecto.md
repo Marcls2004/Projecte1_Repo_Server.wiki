@@ -6,8 +6,12 @@ En el logotipo ya teniamos una idea de como la queriamos pero le dijimos a la ia
 
 <img src="https://github.com/Marcls2004/Projecte1_Repo_Server/blob/main/img_wiki/logo.png" width="300" alt="Logo del Proyecto">
 
-# Paleta de colores
-De momento de paleta de colores hemos pensado que serian los mismos colores que en el logo rosa, fucsia y azul.
+# Paleta de Colores
+- **Color Principal (Azul Eléctrico / Neón):** `#4A47F5` (Utilizado para botones principales, acciones de éxito y cabeceras).
+- **Color Secundario (Magenta / Rosa Ciano):** `#E024E3` (Utilizado para detalles, borde de elementos seleccionados y acento visual).
+- **Color de Fondo (Claro):** `#F8F9FA` (Interfaces limpias tanto en la Web/Wiki como en la APP y Desktop).
+- **Texto y Bajo Contraste:** `#1E1E2F` (Texto principal) y `#6C757D` (Texto secundario).
 
-# Tipografias
-De tipografias lo dejamos para mas adelante.
+# Tipografías Oficiales
+- **Cabeceras y Títulos:** Roboto Bold / Inter SemiBold.
+- **Cuerpo de texto y datos:** Roboto Regular / Inter Regular.
