@@ -15,7 +15,7 @@ La taula de compres tindra el **id** de la compra, el seu **localitzador** de la
 La taula d'esdeveniment tindra el seu **id**, el **id del recinte**, el **codi** que te en el XML, el **nom** del esdeveniment, la **data del esdeveniment**, la **categoria** que te i la seva **descripcio**.
 
 ## Tipus d'entrada
-La taula de tipus d'entrada tindra el seu **id**, **l'id del esdeveniment**, **l'id de la zona**, el **codi** que te en XML, la **quota** que te i el seu **preu**.
+La taula de tipus d'entrada tindra el seu **id**, **l'id del esdeveniment**, **l'id de la zona**, el **codi** que te en XML, el **nom**, la **quota** que te i el seu **preu**.
 
 ##Zones
 La taula de zones tindra el seu **id**, **l'id del recinte**, el seu **codi** que te en el xml, el seu **nom**, el seu **tipus** de zona, el **aforament**, el **numero de files**, **seients per fila**, **fila inici**, **columna inici**.
